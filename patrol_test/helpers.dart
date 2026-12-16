@@ -1,5 +1,5 @@
-import 'package:doodh_app/core/l10n/strings.dart';
-import 'package:doodh_app/main_demo.dart';
+import 'package:milk_ledger/core/l10n/strings.dart';
+import 'package:milk_ledger/main_demo.dart';
 import 'package:patrol/patrol.dart';
 
 /// Starts the demo app (seeded fake Firestore, no Firebase project) in

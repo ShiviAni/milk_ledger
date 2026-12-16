@@ -1,9 +1,9 @@
 import 'package:bloc_test/bloc_test.dart';
-import 'package:doodh_app/data/repositories/dairy_refs.dart';
-import 'package:doodh_app/data/repositories/payment_repository.dart';
-import 'package:doodh_app/features/delivery/bloc/cash_log_cubit.dart';
 import 'package:fake_cloud_firestore/fake_cloud_firestore.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:milk_ledger/data/repositories/dairy_refs.dart';
+import 'package:milk_ledger/data/repositories/payment_repository.dart';
+import 'package:milk_ledger/features/delivery/bloc/cash_log_cubit.dart';
 
 void main() {
   late FakeFirebaseFirestore db;

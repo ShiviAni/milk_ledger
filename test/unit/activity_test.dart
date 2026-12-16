@@ -1,9 +1,9 @@
 import 'package:cloud_firestore/cloud_firestore.dart';
-import 'package:doodh_app/data/models/activity.dart';
-import 'package:doodh_app/data/repositories/activity_repository.dart';
-import 'package:doodh_app/data/repositories/dairy_refs.dart';
 import 'package:fake_cloud_firestore/fake_cloud_firestore.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:milk_ledger/data/models/activity.dart';
+import 'package:milk_ledger/data/repositories/activity_repository.dart';
+import 'package:milk_ledger/data/repositories/dairy_refs.dart';
 
 void main() {
   group('ActivityType.parse', () {

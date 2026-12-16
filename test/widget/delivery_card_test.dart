@@ -1,9 +1,9 @@
-import 'package:doodh_app/core/l10n/strings.dart';
-import 'package:doodh_app/core/theme/app_theme.dart';
-import 'package:doodh_app/data/models/delivery.dart';
-import 'package:doodh_app/features/delivery/delivery_card.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:milk_ledger/core/l10n/strings.dart';
+import 'package:milk_ledger/core/theme/app_theme.dart';
+import 'package:milk_ledger/data/models/delivery.dart';
+import 'package:milk_ledger/features/delivery/delivery_card.dart';
 
 import '../helpers/builders.dart';
 

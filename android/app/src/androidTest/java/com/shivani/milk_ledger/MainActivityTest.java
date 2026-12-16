@@ -1,4 +1,4 @@
-package com.shivani.doodh_app;
+package com.shivani.milk_ledger;
 
 import androidx.test.platform.app.InstrumentationRegistry;
 import org.junit.Test;

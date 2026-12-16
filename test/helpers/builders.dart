@@ -1,6 +1,6 @@
-import 'package:doodh_app/data/models/customer.dart';
-import 'package:doodh_app/data/models/delivery.dart';
-import 'package:doodh_app/data/models/payment.dart';
+import 'package:milk_ledger/data/models/customer.dart';
+import 'package:milk_ledger/data/models/delivery.dart';
+import 'package:milk_ledger/data/models/payment.dart';
 
 Customer customer({
   String id = 'c1',

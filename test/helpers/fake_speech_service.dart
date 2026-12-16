@@ -1,4 +1,4 @@
-import 'package:doodh_app/features/delivery/voice/speech_service.dart';
+import 'package:milk_ledger/features/delivery/voice/speech_service.dart';
 
 /// Scriptable stand-in for the platform recogniser.
 class FakeSpeechService implements SpeechService {

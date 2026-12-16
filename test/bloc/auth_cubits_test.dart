@@ -1,12 +1,12 @@
 import 'dart:async';
 
 import 'package:bloc_test/bloc_test.dart';
-import 'package:doodh_app/data/models/member.dart';
-import 'package:doodh_app/features/auth/auth_service.dart';
-import 'package:doodh_app/features/auth/bloc/login_cubit.dart';
-import 'package:doodh_app/features/auth/bloc/session_cubit.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:milk_ledger/data/models/member.dart';
+import 'package:milk_ledger/features/auth/auth_service.dart';
+import 'package:milk_ledger/features/auth/bloc/login_cubit.dart';
+import 'package:milk_ledger/features/auth/bloc/session_cubit.dart';
 import 'package:mocktail/mocktail.dart';
 
 class _MockAuthService extends Mock implements AuthService {}

@@ -1,4 +1,4 @@
-package com.shivani.doodh_app
+package com.shivani.milk_ledger
 
 import io.flutter.embedding.android.FlutterActivity
 

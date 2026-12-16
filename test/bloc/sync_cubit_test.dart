@@ -1,9 +1,9 @@
 import 'dart:async';
 
 import 'package:bloc_test/bloc_test.dart';
-import 'package:doodh_app/data/repositories/delivery_repository.dart';
-import 'package:doodh_app/features/delivery/bloc/sync_cubit.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:milk_ledger/data/repositories/delivery_repository.dart';
+import 'package:milk_ledger/features/delivery/bloc/sync_cubit.dart';
 import 'package:mocktail/mocktail.dart';
 
 class _MockDeliveryRepository extends Mock implements DeliveryRepository {}

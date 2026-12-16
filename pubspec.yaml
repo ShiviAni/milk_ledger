@@ -1,4 +1,4 @@
-name: doodh_app
+name: milk_ledger
 description: "Doodh Hisab — daily milk delivery tracking for a small dairy."
 publish_to: 'none'
 version: 1.0.0+1

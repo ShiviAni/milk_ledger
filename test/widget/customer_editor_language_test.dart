@@ -1,11 +1,11 @@
-import 'package:doodh_app/core/di/injector.dart';
-import 'package:doodh_app/core/l10n/strings.dart';
-import 'package:doodh_app/core/theme/app_theme.dart';
-import 'package:doodh_app/demo/demo_seed.dart';
-import 'package:doodh_app/features/owner/customers_page.dart';
 import 'package:firebase_auth_mocks/firebase_auth_mocks.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:milk_ledger/core/di/injector.dart';
+import 'package:milk_ledger/core/l10n/strings.dart';
+import 'package:milk_ledger/core/theme/app_theme.dart';
+import 'package:milk_ledger/demo/demo_seed.dart';
+import 'package:milk_ledger/features/owner/customers_page.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 void _usePhoneScreen(WidgetTester tester) {

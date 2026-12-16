@@ -70,7 +70,7 @@ stays true even if something goes wrong.
 
 ## Step 3 — Connect the app
 
-From `~/AndroidStudioProjects/doodh_app`:
+From `~/AndroidStudioProjects/milk_ledger`:
 
 ```bash
 flutterfire configure

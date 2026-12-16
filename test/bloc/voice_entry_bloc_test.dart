@@ -1,8 +1,8 @@
 import 'package:bloc_test/bloc_test.dart';
-import 'package:doodh_app/data/models/customer.dart';
-import 'package:doodh_app/data/models/delivery.dart';
-import 'package:doodh_app/features/delivery/voice/bloc/voice_entry_bloc.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:milk_ledger/data/models/customer.dart';
+import 'package:milk_ledger/data/models/delivery.dart';
+import 'package:milk_ledger/features/delivery/voice/bloc/voice_entry_bloc.dart';
 
 import '../helpers/fake_speech_service.dart';
 

@@ -1,6 +1,6 @@
-import 'package:doodh_app/data/models/customer.dart';
-import 'package:doodh_app/features/delivery/voice/voice_parser.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:milk_ledger/data/models/customer.dart';
+import 'package:milk_ledger/features/delivery/voice/voice_parser.dart';
 
 void main() {
   const parser = VoiceParser();

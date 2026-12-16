@@ -1,19 +1,19 @@
-import 'package:doodh_app/core/di/injector.dart';
-import 'package:doodh_app/core/l10n/strings.dart';
-import 'package:doodh_app/core/theme/app_theme.dart';
-import 'package:doodh_app/data/models/member.dart';
-import 'package:doodh_app/demo/demo_seed.dart';
-import 'package:doodh_app/features/auth/auth_service.dart';
-import 'package:doodh_app/features/owner/customers_page.dart';
-import 'package:doodh_app/features/owner/history_page.dart';
-import 'package:doodh_app/features/owner/money_page.dart';
-import 'package:doodh_app/features/owner/owner_shell.dart';
-import 'package:doodh_app/features/owner/reports_page.dart';
-import 'package:doodh_app/features/owner/settings_page.dart';
-import 'package:doodh_app/features/owner/today_page.dart';
 import 'package:firebase_auth_mocks/firebase_auth_mocks.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:milk_ledger/core/di/injector.dart';
+import 'package:milk_ledger/core/l10n/strings.dart';
+import 'package:milk_ledger/core/theme/app_theme.dart';
+import 'package:milk_ledger/data/models/member.dart';
+import 'package:milk_ledger/demo/demo_seed.dart';
+import 'package:milk_ledger/features/auth/auth_service.dart';
+import 'package:milk_ledger/features/owner/customers_page.dart';
+import 'package:milk_ledger/features/owner/history_page.dart';
+import 'package:milk_ledger/features/owner/money_page.dart';
+import 'package:milk_ledger/features/owner/owner_shell.dart';
+import 'package:milk_ledger/features/owner/reports_page.dart';
+import 'package:milk_ledger/features/owner/settings_page.dart';
+import 'package:milk_ledger/features/owner/today_page.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// The default 800x600 test surface is shorter than any phone; the owner

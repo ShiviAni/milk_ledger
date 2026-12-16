@@ -1,7 +1,7 @@
-import 'package:doodh_app/data/models/bill.dart';
-import 'package:doodh_app/data/models/delivery.dart';
-import 'package:doodh_app/data/repositories/report_repository.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:milk_ledger/data/models/bill.dart';
+import 'package:milk_ledger/data/models/delivery.dart';
+import 'package:milk_ledger/data/repositories/report_repository.dart';
 
 import '../helpers/builders.dart';
 
